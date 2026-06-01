@@ -1,0 +1,11 @@
+{
+  "name": "ci-cd-new",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node tests/ui.test.js"
+  },
+  "dependencies": {
+    "selenium-webdriver": "^4.44.0",
+    "chromedriver": "^148.0.4"
+  }
+}
